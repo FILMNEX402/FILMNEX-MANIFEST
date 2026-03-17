@@ -1,7 +1,7 @@
 {
   "name": "FILMNEX",
   "short_name": "FILMNEX",
-  "start_url": "/",
+  "start_url": "https://www.filmnex.online/",
   "display": "standalone",
   "background_color": "#000000",
   "theme_color": "#e50914",
